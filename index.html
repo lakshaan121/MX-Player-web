@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MX Style Audio Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="mx-wrapper">
+
+    <!-- PLAYER -->
+    <div class="mx-player">
+
+        <!-- RADIO CONTROLS -->
+        <input type="radio" name="track" id="track1" checked>
+        <input type="radio" name="track" id="track2">
+        <input type="radio" name="track" id="track3">
+
+        <!-- AUDIO PLAYERS -->
+        <div class="media media1">
+            <audio controls>
+                <source src="songs/song1.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+        <div class="media media2">
+            <audio controls>
+                <source src="songs/song2.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+        <div class="media media3">
+            <audio controls>
+                <source src="songs/song3.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+    </div>
+
+    <!-- PLAYLIST -->
+    <div class="playlist">
+        <label for="track1">🎵 Song One</label>
+        <label for="track2">🎵 Song Two</label>
+        <label for="track3">🎵 Song Three</label>
+    </div>
+
+</div>
+
+</body>
+</html>
